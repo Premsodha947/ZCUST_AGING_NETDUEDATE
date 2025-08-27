@@ -1,0 +1,4 @@
+@EndUserText.label: 'Customer Ageing service defination'
+define service ZCUST_AGING_DUE_DATE_DEF {
+  expose ZCUST_AGING_DUE_DATE_CUBE;
+}
